@@ -22,4 +22,6 @@ This will ensure that Composer not only knows to install Embargoes, but where to
 
 # Enabling Embargoes
 Once Embargoes has been downloaded, it can be enabled just like any other Drupal module by going to `/admin/modules`, checking the box next to Embargoes, and clicking "Install".
+
+On installation, Embargoes will create two new configuration entities, "Embargoes" and "IP Range", as well as a new table in the database called `embargoes_log` which is used for keeping track of embargo events. These entities (and all of their instantiations) along with the database table will be deleted when uninstalling Embargoes.
  
