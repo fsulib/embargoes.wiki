@@ -20,4 +20,6 @@ and under the `require` section, add:
 
 This will ensure that Composer not only knows to install Embargoes, but where to find it the next time you run `composer install`. Please note that `composer install` will default to using your `composer.lock` file if it is present, to avoid this delete the `composer.lock` file and run `composer install` again. This will target `composer.json` instead, and add any new packages that were not already present. It will also generate a new `composer.lock` file that stores the commit hash of the latest commit to Embargoes from whenever you ran `composer install`, so also note that it will continue to install that version of Embargoes until you run `composer update`.
 
+# Enabling Embargoes
+Once Embargoes has been downloaded, it can be enabled just like any other Drupal module by going to `/admin/modules`, checking the box next to Embargoes, and clicking "Install".
  
