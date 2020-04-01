@@ -2,7 +2,7 @@
 To quickly install the Embargoes module, go to `web/modules/contrib/` directory of your Drupal 8.x instance and git clone the Embargoes GitHub repository with `git clone https://github.com/fsulib/embargoes`.
 
 # Installing with Composer
-Installing Embargoes via Composer is a bit tricky since Embargoes is not on [Packagist](https://packagist.org/)... [yet](https://github.com/fsulib/embargoes/issues/8). If you would like to include Embargoes in your site's `composer.json` file, add the following:
+Installing Embargoes via Composer is a bit tricky since Embargoes is not on [Packagist](https://packagist.org/)... [yet](https://github.com/bryjbrown/embargoes/issues/8). If you would like to include Embargoes in your site's `composer.json` file, add the following:
 
 Under the `repositories` section, add:
 ```
